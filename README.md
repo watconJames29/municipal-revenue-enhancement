@@ -1,1 +1,3 @@
 # Municipal Revenue Enhancement
+
+Smart contract system that enables municipal revenue consultants to optimize collection strategies across jurisdictions. Municipalities can register revenue sources with current vs. potential collection metrics, and the contract automatically calculates efficiency rates. Consultants track improvement strategies with cost-benefit projections and implementation timelines. Also includes functionality for identifying new revenue opportunities with feasibility scoring. The contract handles real-time collection updates that recalculate efficiency automatically, making it useful for ongoing performance monitoring and comparative analysis across different revenue categories.
